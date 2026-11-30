@@ -1,0 +1,8 @@
+Linux LAPTOP-BMGSJ6LL 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+Distributor ID:	Ubuntu
+Description:	Ubuntu 26.04.1 LTS
+Release:	26.04
+Codename:	resolute
+saksham
+LAPTOP-BMGSJ6LL
+ 06:54:39 up 12 min,  1 user,  load average: 0.01, 0.04, 0.00

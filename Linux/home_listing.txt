@@ -1,0 +1,19 @@
+total 76
+drwxr-x--- 10 saksham saksham  4096 Nov 30 06:47 .
+drwxr-xr-x  3 root    root     4096 Nov  7 01:34 ..
+-rw-------  1 saksham saksham 11110 Nov 30 06:20 .bash_history
+-rw-r--r--  1 saksham saksham   220 Nov  7 01:34 .bash_logout
+-rw-r--r--  1 saksham saksham  3771 Nov  7 01:34 .bashrc
+drwxr-x---  4 saksham saksham  4096 Nov  7 01:36 .cache
+drwxr-x---  3 saksham saksham  4096 Nov  7 01:36 .config
+-rw-r--r--  1 saksham saksham    88 Nov 30 06:47 .gitconfig
+-rw-------  1 saksham saksham    20 Nov 30 06:47 .lesshst
+drwx------  3 saksham saksham  4096 Nov 12 17:23 .local
+-rw-rw-r--  1 saksham saksham     0 Nov 30 04:02 .motd_shown
+-rw-r--r--  1 saksham saksham   807 Nov  7 01:34 .profile
+drwxr-xr-x  8 saksham saksham  4096 Nov 30 06:50 Downloads
+drwxr-xr-x  2 saksham saksham  4096 Nov 12 18:15 cse103_backups
+drwxr-xr-x  4 saksham saksham  4096 Nov 13 12:36 cse103_lab
+drwxr-xr-x  3 saksham saksham  4096 Nov 29 19:01 developer-portfolio
+-rw-r--r--  1 saksham saksham    21 Nov 13 13:52 main.py
+drwxr-xr-x  4 saksham saksham  4096 Nov 13 18:18 my_first_repo_backup
