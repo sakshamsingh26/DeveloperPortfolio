@@ -38,3 +38,10 @@ This portfolio shows the skills I learned in four labs: Linux commands, shell sc
 
 ### API
 ![API](Screenshots/api_output.png)
+
+### Professional Profiles
+<img width="2560" height="1240" alt="image" src="[https://github.com/user-attachments/assets/75ba4eef-0f03-4a2e-8515-8acb459c279e](https://raw.githubusercontent.com/sakshamsingh26/DeveloperPortfolio/refs/heads/main/Portfolio/GitHub_Profile.png)" />
+<img width="1066" height="1168" alt="Screenshot image" src="[https://github.com/user-attachments/assets/86c9ddac-7523-491b-a38a-ab8f0f72f2d9](https://raw.githubusercontent.com/sakshamsingh26/DeveloperPortfolio/refs/heads/main/Portfolio/LinkedIn_Profile.png)" />
+
+### Portfolio Website
+url: https://sakshamsingh26.github.io/developer-portfolio/ 
